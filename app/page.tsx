@@ -608,11 +608,11 @@ export default function Home() {
                           <SpecialHoursDisclosure>
                             <ul className="w-full space-y-1 text-lg text-gray-700">
                               <li className="flex justify-between">
-                                13/07/2026 - 13/08/2026 (Lun-Ven) <br />
-                                <span className="font-medium">08:30-13:30</span>
+                                07/12/2026 <br />
+                                <span className="font-medium">Chiuso</span>
                               </li>
                               <li className="flex justify-between">
-                                14/08/2026 - 31/08/2026 <br />
+                                08/12/2026 <br />
                                 <span className="font-medium">Chiuso</span>
                               </li>
                             </ul>
@@ -722,7 +722,11 @@ export default function Home() {
                           <SpecialHoursDisclosure>
                             <ul className="w-full space-y-1 text-lg text-gray-700">
                               <li className="flex justify-between">
-                                03/08/2026 - 29/08/2026 <br />
+                                07/12/2026 <br />
+                                <span className="font-medium">Chiuso</span>
+                              </li>
+                              <li className="flex justify-between">
+                                08/12/2026 <br />
                                 <span className="font-medium">Chiuso</span>
                               </li>
                             </ul>
