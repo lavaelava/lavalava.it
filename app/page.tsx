@@ -608,11 +608,15 @@ export default function Home() {
                           <SpecialHoursDisclosure>
                             <ul className="w-full space-y-1 text-lg text-gray-700">
                               <li className="flex justify-between">
-                                07/12/2026 <br />
+                                25/12/2026 - 26/12/2026 <br />
                                 <span className="font-medium">Chiuso</span>
                               </li>
                               <li className="flex justify-between">
-                                08/12/2026 <br />
+                                31/12/2026 - 01/01/2027 <br />
+                                <span className="font-medium">Chiuso</span>
+                              </li>
+                              <li className="flex justify-between">
+                                04/01/2027 - 06/01/2027 <br />
                                 <span className="font-medium">Chiuso</span>
                               </li>
                             </ul>
@@ -722,11 +726,15 @@ export default function Home() {
                           <SpecialHoursDisclosure>
                             <ul className="w-full space-y-1 text-lg text-gray-700">
                               <li className="flex justify-between">
-                                07/12/2026 <br />
+                                25/12/2026 - 26/12/2026 <br />
                                 <span className="font-medium">Chiuso</span>
                               </li>
                               <li className="flex justify-between">
-                                08/12/2026 <br />
+                                01/01/2027 - 02/01/2027 <br />
+                                <span className="font-medium">Chiuso</span>
+                              </li>
+                              <li className="flex justify-between">
+                                06/01/2027 <br />
                                 <span className="font-medium">Chiuso</span>
                               </li>
                             </ul>
